@@ -1,0 +1,1 @@
+Dear {{ borrower_name }}, your repayment is overdue. Late fee: UGX {{ late_fee }}.
